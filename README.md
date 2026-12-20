@@ -1,1 +1,4 @@
-# ransomware_keylogger
+Sobre o projeto
+Este repositório documenta um projeto prático de Analise e Proteção contra ataques Cibernéticos desenvolvido como desafio do curso na DIO. O objetivo foi simular, em ambiente controlado e isolado, cenários reais de ataques Cibernéticos através da criação de Ransomware e Keylogger, com o obejtivo de mostrar como funciona um ataque de criptografia/ descriptografai dos dados e como os hacker fazer para receber tudo que os usuários digitam.
+
+Mais do que "roubar dados", o foco do projeto foi entender a lógica de como os atacantes conseguem roubar e criptografar os dados, reconhecer como o processo funciona, como os dados são criptografados e depois em diversar vezes não são descripoigrafados, entender também como funciona o ataca em segundo plano e como o invasor consegue copiar tudo que escrevemos e fizmos sem nem o usuário perceber, e propor medidas de mitigação técnicas e práticas.
